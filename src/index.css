@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Match Olly's exact body styles from layout.theme.css */
+body {
+  font-family: "Nunito Sans", sans-serif;
+  font-weight: 400;
+  color: #161d25;
+  font-size: 13px;
+  line-height: 24px;
+  background-color: #ffffff;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-font-smoothing: antialiased;
+  -webkit-text-size-adjust: none;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+}
+
+/* Olly uses PPWoodland for headings — Poppins is the closest Google Font */
+h1,
+h2,
+h3,
+h4,
+.font-display {
+  font-family: "Poppins", sans-serif;
+}
+
+/* Olly nav links */
+a {
+  text-decoration: none;
+}
