@@ -19,7 +19,7 @@ export default function Footer() {
           {/* Column 1: Logo, Newsletter & Socials */}
           <div className="lg:col-span-4 flex flex-col items-start">
             <img
-              src="https://www.olly.com/cdn/shop/t/301/assets/logo-magenta.svg?v=2"
+              src="/images/logo-magenta.svg"
               alt="OLLY"
               className="h-6 w-auto brightness-0 invert mb-4"
             />

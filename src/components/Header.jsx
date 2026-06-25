@@ -12,7 +12,7 @@ export default function Header() {
         {/* Logo */}
         <a href="#" className="flex items-center shrink-0">
           <img
-            src="https://www.olly.com/cdn/shop/t/301/assets/logo-magenta.svg?v=2"
+            src="/images/logo-magenta.svg"
             alt="OLLY"
             className="h-6 sm:h-7 w-auto"
           />
